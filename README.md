@@ -88,7 +88,7 @@
   "education"   : "B.Tech CSE — CMR University | BS Data Science — IIT Madras",
   "alias"       : "BezForge",
   "location"    : "Bangalore, India",
-  "status"      : "🟢 Online — last pushed to voxera 20h ago",
+  "status"      : "🟢 Online — last pushed to voxera 1d ago",
   "focus"       : ["AI/ML", "Software Engineering", "Competitive Programming"],
   "personality" : "Builder · Creator · Thinker",
   "mission"     : "I code what motivates me — on the spot. I enjoy the arts,\n                   contemplative thought, and multi-faceted, intellectually\n                   demanding, and imaginatively rigorous projects."

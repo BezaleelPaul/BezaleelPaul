@@ -52,125 +52,125 @@
   <circle cx="400" cy="160" r="290" fill="url(#glow-spot)" />
 
   
-    <text x="8" y="0" font-family="monospace" font-size="10" opacity="0.1306081101722146" filter="url(#soft-glow)">
-      <tspan x="8" dy="10" fill="#d8ffd0">4</tspan><tspan x="8" dy="10" fill="#39ff14">8</tspan><tspan x="8" dy="10" fill="#39ff14">6</tspan><tspan x="8" dy="10" fill="#39ff14">]</tspan><tspan x="8" dy="10" fill="#39ff14">@</tspan><tspan x="8" dy="10" fill="#39ff14">[</tspan><tspan x="8" dy="10" fill="#39ff14">?</tspan><tspan x="8" dy="10" fill="#39ff14">4</tspan><tspan x="8" dy="10" fill="#39ff14">[</tspan><tspan x="8" dy="10" fill="#39ff14">2</tspan><tspan x="8" dy="10" fill="#39ff14">@</tspan><tspan x="8" dy="10" fill="#39ff14">D</tspan><tspan x="8" dy="10" fill="#39ff14">;</tspan><tspan x="8" dy="10" fill="#39ff14">=</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-210;0,320" dur="2.6766825549083753s" begin="3.527261633342439s" repeatCount="indefinite"/>
+    <text x="8" y="0" font-family="monospace" font-size="10" opacity="0.2618134394453496" filter="url(#soft-glow)">
+      <tspan x="8" dy="10" fill="#d8ffd0">9</tspan><tspan x="8" dy="10" fill="#39ff14">2</tspan><tspan x="8" dy="10" fill="#39ff14">]</tspan><tspan x="8" dy="10" fill="#39ff14">.</tspan><tspan x="8" dy="10" fill="#39ff14">F</tspan><tspan x="8" dy="10" fill="#39ff14">B</tspan><tspan x="8" dy="10" fill="#39ff14">@</tspan><tspan x="8" dy="10" fill="#39ff14">1</tspan><tspan x="8" dy="10" fill="#39ff14">7</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-160;0,320" dur="3.8841582670419044s" begin="4.498246118641724s" repeatCount="indefinite"/>
     </text>
-    <text x="42" y="0" font-family="monospace" font-size="10" opacity="0.19194108820932101" filter="url(#soft-glow)">
-      <tspan x="42" dy="10" fill="#d8ffd0">@</tspan><tspan x="42" dy="10" fill="#39ff14">;</tspan><tspan x="42" dy="10" fill="#39ff14">4</tspan><tspan x="42" dy="10" fill="#39ff14">4</tspan><tspan x="42" dy="10" fill="#39ff14">8</tspan><tspan x="42" dy="10" fill="#39ff14">8</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-130;0,320" dur="2.3561922911395277s" begin="0.5126781349013843s" repeatCount="indefinite"/>
+    <text x="34" y="0" font-family="monospace" font-size="10" opacity="0.17008929936361694" filter="url(#soft-glow)">
+      <tspan x="34" dy="10" fill="#d8ffd0">6</tspan><tspan x="34" dy="10" fill="#39ff14">1</tspan><tspan x="34" dy="10" fill="#39ff14">:</tspan><tspan x="34" dy="10" fill="#39ff14">2</tspan><tspan x="34" dy="10" fill="#39ff14">1</tspan><tspan x="34" dy="10" fill="#39ff14">:</tspan><tspan x="34" dy="10" fill="#39ff14">0</tspan><tspan x="34" dy="10" fill="#39ff14">8</tspan><tspan x="34" dy="10" fill="#39ff14">9</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-160;0,320" dur="3.4249683765717656s" begin="1.887646981329158s" repeatCount="indefinite"/>
     </text>
-    <text x="76" y="0" font-family="monospace" font-size="10" opacity="0.2661514463529536" filter="url(#soft-glow)">
-      <tspan x="76" dy="10" fill="#d8ffd0">$</tspan><tspan x="76" dy="10" fill="#39ff14">E</tspan><tspan x="76" dy="10" fill="#39ff14">#</tspan><tspan x="76" dy="10" fill="#39ff14">8</tspan><tspan x="76" dy="10" fill="#39ff14">C</tspan><tspan x="76" dy="10" fill="#39ff14">.</tspan><tspan x="76" dy="10" fill="#39ff14">%</tspan><tspan x="76" dy="10" fill="#39ff14">@</tspan><tspan x="76" dy="10" fill="#39ff14">7</tspan><tspan x="76" dy="10" fill="#39ff14">0</tspan><tspan x="76" dy="10" fill="#39ff14">@</tspan><tspan x="76" dy="10" fill="#39ff14">2</tspan><tspan x="76" dy="10" fill="#39ff14">[</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-200;0,320" dur="2.2678792059318553s" begin="3.36301513298169s" repeatCount="indefinite"/>
+    <text x="61" y="0" font-family="monospace" font-size="10" opacity="0.11875161830376463" filter="url(#soft-glow)">
+      <tspan x="61" dy="10" fill="#d8ffd0">4</tspan><tspan x="61" dy="10" fill="#39ff14">#</tspan><tspan x="61" dy="10" fill="#39ff14">4</tspan><tspan x="61" dy="10" fill="#39ff14">@</tspan><tspan x="61" dy="10" fill="#39ff14">C</tspan><tspan x="61" dy="10" fill="#39ff14">D</tspan><tspan x="61" dy="10" fill="#39ff14">#</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-140;0,320" dur="3.802696912898483s" begin="1.377040428490098s" repeatCount="indefinite"/>
     </text>
-    <text x="103" y="0" font-family="monospace" font-size="10" opacity="0.15296820914214052" filter="url(#soft-glow)">
-      <tspan x="103" dy="10" fill="#d8ffd0">7</tspan><tspan x="103" dy="10" fill="#39ff14">=</tspan><tspan x="103" dy="10" fill="#39ff14">[</tspan><tspan x="103" dy="10" fill="#39ff14">F</tspan><tspan x="103" dy="10" fill="#39ff14">;</tspan><tspan x="103" dy="10" fill="#39ff14">]</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-130;0,320" dur="4.505222224032892s" begin="3.2878710564878584s" repeatCount="indefinite"/>
+    <text x="94" y="0" font-family="monospace" font-size="10" opacity="0.2395786078756677" filter="url(#soft-glow)">
+      <tspan x="94" dy="10" fill="#d8ffd0">4</tspan><tspan x="94" dy="10" fill="#39ff14">.</tspan><tspan x="94" dy="10" fill="#39ff14">+</tspan><tspan x="94" dy="10" fill="#39ff14">+</tspan><tspan x="94" dy="10" fill="#39ff14">%</tspan><tspan x="94" dy="10" fill="#39ff14">0</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-130;0,320" dur="3.4175784730375662s" begin="0.23290821630434888s" repeatCount="indefinite"/>
     </text>
-    <text x="133" y="0" font-family="monospace" font-size="10" opacity="0.22080068524020002" filter="url(#soft-glow)">
-      <tspan x="133" dy="10" fill="#d8ffd0">$</tspan><tspan x="133" dy="10" fill="#39ff14">1</tspan><tspan x="133" dy="10" fill="#39ff14">:</tspan><tspan x="133" dy="10" fill="#39ff14">#</tspan><tspan x="133" dy="10" fill="#39ff14">]</tspan><tspan x="133" dy="10" fill="#39ff14">$</tspan><tspan x="133" dy="10" fill="#39ff14">:</tspan><tspan x="133" dy="10" fill="#39ff14">?</tspan><tspan x="133" dy="10" fill="#39ff14">0</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-160;0,320" dur="3.9120909469327962s" begin="1.660538077387012s" repeatCount="indefinite"/>
+    <text x="124" y="0" font-family="monospace" font-size="10" opacity="0.1776713191355109" filter="url(#soft-glow)">
+      <tspan x="124" dy="10" fill="#d8ffd0">*</tspan><tspan x="124" dy="10" fill="#39ff14">?</tspan><tspan x="124" dy="10" fill="#39ff14">:</tspan><tspan x="124" dy="10" fill="#39ff14">C</tspan><tspan x="124" dy="10" fill="#39ff14">C</tspan><tspan x="124" dy="10" fill="#39ff14">5</tspan><tspan x="124" dy="10" fill="#39ff14">*</tspan><tspan x="124" dy="10" fill="#39ff14">9</tspan><tspan x="124" dy="10" fill="#39ff14">1</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-160;0,320" dur="4.506865488451116s" begin="0.9423207148272712s" repeatCount="indefinite"/>
     </text>
-    <text x="151" y="0" font-family="monospace" font-size="10" opacity="0.11864970950941459" filter="url(#soft-glow)">
-      <tspan x="151" dy="10" fill="#d8ffd0">2</tspan><tspan x="151" dy="10" fill="#39ff14">A</tspan><tspan x="151" dy="10" fill="#39ff14">$</tspan><tspan x="151" dy="10" fill="#39ff14">:</tspan><tspan x="151" dy="10" fill="#39ff14">8</tspan><tspan x="151" dy="10" fill="#39ff14">4</tspan><tspan x="151" dy="10" fill="#39ff14">*</tspan><tspan x="151" dy="10" fill="#39ff14">[</tspan><tspan x="151" dy="10" fill="#39ff14">F</tspan><tspan x="151" dy="10" fill="#39ff14">D</tspan><tspan x="151" dy="10" fill="#39ff14">+</tspan><tspan x="151" dy="10" fill="#39ff14">;</tspan><tspan x="151" dy="10" fill="#39ff14">*</tspan><tspan x="151" dy="10" fill="#39ff14">3</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-210;0,320" dur="3.0596672886597314s" begin="1.5778853579203442s" repeatCount="indefinite"/>
+    <text x="155" y="0" font-family="monospace" font-size="10" opacity="0.14701252986625296" filter="url(#soft-glow)">
+      <tspan x="155" dy="10" fill="#d8ffd0">8</tspan><tspan x="155" dy="10" fill="#39ff14">#</tspan><tspan x="155" dy="10" fill="#39ff14">5</tspan><tspan x="155" dy="10" fill="#39ff14">5</tspan><tspan x="155" dy="10" fill="#39ff14">8</tspan><tspan x="155" dy="10" fill="#39ff14">9</tspan><tspan x="155" dy="10" fill="#39ff14">F</tspan><tspan x="155" dy="10" fill="#39ff14">#</tspan><tspan x="155" dy="10" fill="#39ff14">6</tspan><tspan x="155" dy="10" fill="#39ff14">2</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-170;0,320" dur="2.9896081293144583s" begin="1.9240927800843455s" repeatCount="indefinite"/>
     </text>
-    <text x="171" y="0" font-family="monospace" font-size="10" opacity="0.21004337190793682" filter="url(#soft-glow)">
-      <tspan x="171" dy="10" fill="#d8ffd0">$</tspan><tspan x="171" dy="10" fill="#39ff14">*</tspan><tspan x="171" dy="10" fill="#39ff14">9</tspan><tspan x="171" dy="10" fill="#39ff14">?</tspan><tspan x="171" dy="10" fill="#39ff14">[</tspan><tspan x="171" dy="10" fill="#39ff14">9</tspan><tspan x="171" dy="10" fill="#39ff14">#</tspan><tspan x="171" dy="10" fill="#39ff14">=</tspan><tspan x="171" dy="10" fill="#39ff14">D</tspan><tspan x="171" dy="10" fill="#39ff14">C</tspan><tspan x="171" dy="10" fill="#39ff14">#</tspan><tspan x="171" dy="10" fill="#39ff14">*</tspan><tspan x="171" dy="10" fill="#39ff14">7</tspan><tspan x="171" dy="10" fill="#39ff14">6</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-210;0,320" dur="2.6358345401190286s" begin="0.563184901968657s" repeatCount="indefinite"/>
+    <text x="184" y="0" font-family="monospace" font-size="10" opacity="0.21613095374886676" filter="url(#soft-glow)">
+      <tspan x="184" dy="10" fill="#d8ffd0">?</tspan><tspan x="184" dy="10" fill="#39ff14">5</tspan><tspan x="184" dy="10" fill="#39ff14">:</tspan><tspan x="184" dy="10" fill="#39ff14">B</tspan><tspan x="184" dy="10" fill="#39ff14">*</tspan><tspan x="184" dy="10" fill="#39ff14">;</tspan><tspan x="184" dy="10" fill="#39ff14">*</tspan><tspan x="184" dy="10" fill="#39ff14">A</tspan><tspan x="184" dy="10" fill="#39ff14">D</tspan><tspan x="184" dy="10" fill="#39ff14">A</tspan><tspan x="184" dy="10" fill="#39ff14">%</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-180;0,320" dur="3.9686084583823362s" begin="1.6697235171253229s" repeatCount="indefinite"/>
     </text>
-    <text x="197" y="0" font-family="monospace" font-size="10" opacity="0.19111680814813867" filter="url(#soft-glow)">
-      <tspan x="197" dy="10" fill="#d8ffd0">.</tspan><tspan x="197" dy="10" fill="#39ff14">5</tspan><tspan x="197" dy="10" fill="#39ff14">.</tspan><tspan x="197" dy="10" fill="#39ff14">8</tspan><tspan x="197" dy="10" fill="#39ff14">*</tspan><tspan x="197" dy="10" fill="#39ff14">0</tspan><tspan x="197" dy="10" fill="#39ff14">C</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-140;0,320" dur="2.6643571279712432s" begin="1.3875395678491258s" repeatCount="indefinite"/>
+    <text x="209" y="0" font-family="monospace" font-size="10" opacity="0.153769404572022" filter="url(#soft-glow)">
+      <tspan x="209" dy="10" fill="#d8ffd0">2</tspan><tspan x="209" dy="10" fill="#39ff14">E</tspan><tspan x="209" dy="10" fill="#39ff14">1</tspan><tspan x="209" dy="10" fill="#39ff14">*</tspan><tspan x="209" dy="10" fill="#39ff14">9</tspan><tspan x="209" dy="10" fill="#39ff14">3</tspan><tspan x="209" dy="10" fill="#39ff14">?</tspan><tspan x="209" dy="10" fill="#39ff14">7</tspan><tspan x="209" dy="10" fill="#39ff14">3</tspan><tspan x="209" dy="10" fill="#39ff14">*</tspan><tspan x="209" dy="10" fill="#39ff14">4</tspan><tspan x="209" dy="10" fill="#39ff14">.</tspan><tspan x="209" dy="10" fill="#39ff14">C</tspan><tspan x="209" dy="10" fill="#39ff14">?</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-210;0,320" dur="3.8025865381235104s" begin="4.1954126794423185s" repeatCount="indefinite"/>
     </text>
-    <text x="230" y="0" font-family="monospace" font-size="10" opacity="0.18651206437562534" filter="url(#soft-glow)">
-      <tspan x="230" dy="10" fill="#d8ffd0">9</tspan><tspan x="230" dy="10" fill="#39ff14">*</tspan><tspan x="230" dy="10" fill="#39ff14">7</tspan><tspan x="230" dy="10" fill="#39ff14">4</tspan><tspan x="230" dy="10" fill="#39ff14">E</tspan><tspan x="230" dy="10" fill="#39ff14">3</tspan><tspan x="230" dy="10" fill="#39ff14">+</tspan><tspan x="230" dy="10" fill="#39ff14">2</tspan><tspan x="230" dy="10" fill="#39ff14">F</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-160;0,320" dur="4.532460237818908s" begin="0.6293840544174318s" repeatCount="indefinite"/>
+    <text x="230" y="0" font-family="monospace" font-size="10" opacity="0.2588435727780517" filter="url(#soft-glow)">
+      <tspan x="230" dy="10" fill="#d8ffd0">:</tspan><tspan x="230" dy="10" fill="#39ff14">]</tspan><tspan x="230" dy="10" fill="#39ff14">@</tspan><tspan x="230" dy="10" fill="#39ff14">6</tspan><tspan x="230" dy="10" fill="#39ff14">#</tspan><tspan x="230" dy="10" fill="#39ff14">A</tspan><tspan x="230" dy="10" fill="#39ff14">7</tspan><tspan x="230" dy="10" fill="#39ff14">3</tspan><tspan x="230" dy="10" fill="#39ff14">6</tspan><tspan x="230" dy="10" fill="#39ff14">7</tspan><tspan x="230" dy="10" fill="#39ff14">*</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-180;0,320" dur="3.3574110266728905s" begin="3.0680391607901254s" repeatCount="indefinite"/>
     </text>
-    <text x="261" y="0" font-family="monospace" font-size="10" opacity="0.14979490287253577" filter="url(#soft-glow)">
-      <tspan x="261" dy="10" fill="#d8ffd0">;</tspan><tspan x="261" dy="10" fill="#39ff14">D</tspan><tspan x="261" dy="10" fill="#39ff14">5</tspan><tspan x="261" dy="10" fill="#39ff14">0</tspan><tspan x="261" dy="10" fill="#39ff14">;</tspan><tspan x="261" dy="10" fill="#39ff14">9</tspan><tspan x="261" dy="10" fill="#39ff14">$</tspan><tspan x="261" dy="10" fill="#39ff14">7</tspan><tspan x="261" dy="10" fill="#39ff14">$</tspan><tspan x="261" dy="10" fill="#39ff14">7</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-170;0,320" dur="4.649639529745418s" begin="3.9527596352863337s" repeatCount="indefinite"/>
+    <text x="253" y="0" font-family="monospace" font-size="10" opacity="0.27866003255739524" filter="url(#soft-glow)">
+      <tspan x="253" dy="10" fill="#d8ffd0">#</tspan><tspan x="253" dy="10" fill="#39ff14">8</tspan><tspan x="253" dy="10" fill="#39ff14">3</tspan><tspan x="253" dy="10" fill="#39ff14">[</tspan><tspan x="253" dy="10" fill="#39ff14">?</tspan><tspan x="253" dy="10" fill="#39ff14">E</tspan><tspan x="253" dy="10" fill="#39ff14">8</tspan><tspan x="253" dy="10" fill="#39ff14">3</tspan><tspan x="253" dy="10" fill="#39ff14">%</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-160;0,320" dur="3.6156202321131428s" begin="2.143986634349359s" repeatCount="indefinite"/>
     </text>
-    <text x="292" y="0" font-family="monospace" font-size="10" opacity="0.24402414394915048" filter="url(#soft-glow)">
-      <tspan x="292" dy="10" fill="#d8ffd0">C</tspan><tspan x="292" dy="10" fill="#39ff14">0</tspan><tspan x="292" dy="10" fill="#39ff14">A</tspan><tspan x="292" dy="10" fill="#39ff14">]</tspan><tspan x="292" dy="10" fill="#39ff14">?</tspan><tspan x="292" dy="10" fill="#39ff14">=</tspan><tspan x="292" dy="10" fill="#39ff14">=</tspan><tspan x="292" dy="10" fill="#39ff14">%</tspan><tspan x="292" dy="10" fill="#39ff14">*</tspan><tspan x="292" dy="10" fill="#39ff14">5</tspan><tspan x="292" dy="10" fill="#39ff14">*</tspan><tspan x="292" dy="10" fill="#39ff14">3</tspan><tspan x="292" dy="10" fill="#39ff14">2</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-200;0,320" dur="3.293417468598535s" begin="2.6582505718746887s" repeatCount="indefinite"/>
+    <text x="277" y="0" font-family="monospace" font-size="10" opacity="0.14493616704437554" filter="url(#soft-glow)">
+      <tspan x="277" dy="10" fill="#d8ffd0">0</tspan><tspan x="277" dy="10" fill="#39ff14">2</tspan><tspan x="277" dy="10" fill="#39ff14">*</tspan><tspan x="277" dy="10" fill="#39ff14">C</tspan><tspan x="277" dy="10" fill="#39ff14">E</tspan><tspan x="277" dy="10" fill="#39ff14">F</tspan><tspan x="277" dy="10" fill="#39ff14">E</tspan><tspan x="277" dy="10" fill="#39ff14">C</tspan><tspan x="277" dy="10" fill="#39ff14">E</tspan><tspan x="277" dy="10" fill="#39ff14">$</tspan><tspan x="277" dy="10" fill="#39ff14">B</tspan><tspan x="277" dy="10" fill="#39ff14">:</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-190;0,320" dur="2.4196897194875007s" begin="1.751112207759205s" repeatCount="indefinite"/>
     </text>
-    <text x="322" y="0" font-family="monospace" font-size="10" opacity="0.12801109238288022" filter="url(#soft-glow)">
-      <tspan x="322" dy="10" fill="#d8ffd0">:</tspan><tspan x="322" dy="10" fill="#39ff14">$</tspan><tspan x="322" dy="10" fill="#39ff14">@</tspan><tspan x="322" dy="10" fill="#39ff14">=</tspan><tspan x="322" dy="10" fill="#39ff14">]</tspan><tspan x="322" dy="10" fill="#39ff14">*</tspan><tspan x="322" dy="10" fill="#39ff14">A</tspan><tspan x="322" dy="10" fill="#39ff14">?</tspan><tspan x="322" dy="10" fill="#39ff14">:</tspan><tspan x="322" dy="10" fill="#39ff14">#</tspan><tspan x="322" dy="10" fill="#39ff14">D</tspan><tspan x="322" dy="10" fill="#39ff14">5</tspan><tspan x="322" dy="10" fill="#39ff14">1</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-200;0,320" dur="3.5378141373172527s" begin="0.2241316437742612s" repeatCount="indefinite"/>
+    <text x="309" y="0" font-family="monospace" font-size="10" opacity="0.11456607262767837" filter="url(#soft-glow)">
+      <tspan x="309" dy="10" fill="#d8ffd0">$</tspan><tspan x="309" dy="10" fill="#39ff14">9</tspan><tspan x="309" dy="10" fill="#39ff14">3</tspan><tspan x="309" dy="10" fill="#39ff14">9</tspan><tspan x="309" dy="10" fill="#39ff14">C</tspan><tspan x="309" dy="10" fill="#39ff14">:</tspan><tspan x="309" dy="10" fill="#39ff14">3</tspan><tspan x="309" dy="10" fill="#39ff14">B</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-150;0,320" dur="2.8390198670338407s" begin="2.25088587400081s" repeatCount="indefinite"/>
     </text>
-    <text x="352" y="0" font-family="monospace" font-size="10" opacity="0.25170677749462655" filter="url(#soft-glow)">
-      <tspan x="352" dy="10" fill="#d8ffd0">+</tspan><tspan x="352" dy="10" fill="#39ff14">;</tspan><tspan x="352" dy="10" fill="#39ff14">@</tspan><tspan x="352" dy="10" fill="#39ff14">3</tspan><tspan x="352" dy="10" fill="#39ff14">;</tspan><tspan x="352" dy="10" fill="#39ff14">.</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-130;0,320" dur="3.755961412503657s" begin="2.4280692405894277s" repeatCount="indefinite"/>
+    <text x="327" y="0" font-family="monospace" font-size="10" opacity="0.16542783272185588" filter="url(#soft-glow)">
+      <tspan x="327" dy="10" fill="#d8ffd0">$</tspan><tspan x="327" dy="10" fill="#39ff14">0</tspan><tspan x="327" dy="10" fill="#39ff14">2</tspan><tspan x="327" dy="10" fill="#39ff14">7</tspan><tspan x="327" dy="10" fill="#39ff14">9</tspan><tspan x="327" dy="10" fill="#39ff14">1</tspan><tspan x="327" dy="10" fill="#39ff14">.</tspan><tspan x="327" dy="10" fill="#39ff14">.</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-150;0,320" dur="4.489561366323603s" begin="0.01209743890610887s" repeatCount="indefinite"/>
     </text>
-    <text x="377" y="0" font-family="monospace" font-size="10" opacity="0.11731422285529734" filter="url(#soft-glow)">
-      <tspan x="377" dy="10" fill="#d8ffd0">[</tspan><tspan x="377" dy="10" fill="#39ff14">E</tspan><tspan x="377" dy="10" fill="#39ff14">E</tspan><tspan x="377" dy="10" fill="#39ff14">?</tspan><tspan x="377" dy="10" fill="#39ff14">1</tspan><tspan x="377" dy="10" fill="#39ff14">8</tspan><tspan x="377" dy="10" fill="#39ff14">B</tspan><tspan x="377" dy="10" fill="#39ff14">F</tspan><tspan x="377" dy="10" fill="#39ff14">%</tspan><tspan x="377" dy="10" fill="#39ff14">%</tspan><tspan x="377" dy="10" fill="#39ff14">2</tspan><tspan x="377" dy="10" fill="#39ff14">6</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-190;0,320" dur="4.048636548791047s" begin="1.8546665793702461s" repeatCount="indefinite"/>
+    <text x="358" y="0" font-family="monospace" font-size="10" opacity="0.22142368751702612" filter="url(#soft-glow)">
+      <tspan x="358" dy="10" fill="#d8ffd0">3</tspan><tspan x="358" dy="10" fill="#39ff14">6</tspan><tspan x="358" dy="10" fill="#39ff14">6</tspan><tspan x="358" dy="10" fill="#39ff14">5</tspan><tspan x="358" dy="10" fill="#39ff14">.</tspan><tspan x="358" dy="10" fill="#39ff14">8</tspan><tspan x="358" dy="10" fill="#39ff14">F</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-140;0,320" dur="3.4884788254227397s" begin="2.7051853028201474s" repeatCount="indefinite"/>
     </text>
-    <text x="407" y="0" font-family="monospace" font-size="10" opacity="0.16162987127612738" filter="url(#soft-glow)">
-      <tspan x="407" dy="10" fill="#d8ffd0">B</tspan><tspan x="407" dy="10" fill="#39ff14">E</tspan><tspan x="407" dy="10" fill="#39ff14">6</tspan><tspan x="407" dy="10" fill="#39ff14">]</tspan><tspan x="407" dy="10" fill="#39ff14">B</tspan><tspan x="407" dy="10" fill="#39ff14">*</tspan><tspan x="407" dy="10" fill="#39ff14">3</tspan><tspan x="407" dy="10" fill="#39ff14">8</tspan><tspan x="407" dy="10" fill="#39ff14">2</tspan><tspan x="407" dy="10" fill="#39ff14">?</tspan><tspan x="407" dy="10" fill="#39ff14">5</tspan><tspan x="407" dy="10" fill="#39ff14">E</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-190;0,320" dur="2.8147139700990786s" begin="2.419666316327978s" repeatCount="indefinite"/>
+    <text x="377" y="0" font-family="monospace" font-size="10" opacity="0.10748945131476721" filter="url(#soft-glow)">
+      <tspan x="377" dy="10" fill="#d8ffd0">@</tspan><tspan x="377" dy="10" fill="#39ff14">%</tspan><tspan x="377" dy="10" fill="#39ff14">0</tspan><tspan x="377" dy="10" fill="#39ff14">D</tspan><tspan x="377" dy="10" fill="#39ff14">%</tspan><tspan x="377" dy="10" fill="#39ff14">=</tspan><tspan x="377" dy="10" fill="#39ff14">;</tspan><tspan x="377" dy="10" fill="#39ff14">C</tspan><tspan x="377" dy="10" fill="#39ff14">D</tspan><tspan x="377" dy="10" fill="#39ff14">+</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-170;0,320" dur="2.764445685123703s" begin="4.111875122792041s" repeatCount="indefinite"/>
     </text>
-    <text x="427" y="0" font-family="monospace" font-size="10" opacity="0.1160621902162582" filter="url(#soft-glow)">
-      <tspan x="427" dy="10" fill="#d8ffd0">E</tspan><tspan x="427" dy="10" fill="#39ff14">F</tspan><tspan x="427" dy="10" fill="#39ff14">@</tspan><tspan x="427" dy="10" fill="#39ff14">0</tspan><tspan x="427" dy="10" fill="#39ff14">1</tspan><tspan x="427" dy="10" fill="#39ff14">3</tspan><tspan x="427" dy="10" fill="#39ff14">A</tspan><tspan x="427" dy="10" fill="#39ff14">=</tspan><tspan x="427" dy="10" fill="#39ff14">C</tspan><tspan x="427" dy="10" fill="#39ff14">E</tspan><tspan x="427" dy="10" fill="#39ff14">%</tspan><tspan x="427" dy="10" fill="#39ff14">9</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-190;0,320" dur="4.60500278269677s" begin="1.1313012185355753s" repeatCount="indefinite"/>
+    <text x="402" y="0" font-family="monospace" font-size="10" opacity="0.2468251408358284" filter="url(#soft-glow)">
+      <tspan x="402" dy="10" fill="#d8ffd0">?</tspan><tspan x="402" dy="10" fill="#39ff14">F</tspan><tspan x="402" dy="10" fill="#39ff14">%</tspan><tspan x="402" dy="10" fill="#39ff14">D</tspan><tspan x="402" dy="10" fill="#39ff14">@</tspan><tspan x="402" dy="10" fill="#39ff14">2</tspan><tspan x="402" dy="10" fill="#39ff14">1</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-140;0,320" dur="4.626616830206588s" begin="2.047051107378569s" repeatCount="indefinite"/>
     </text>
-    <text x="449" y="0" font-family="monospace" font-size="10" opacity="0.17978025186489258" filter="url(#soft-glow)">
-      <tspan x="449" dy="10" fill="#d8ffd0">[</tspan><tspan x="449" dy="10" fill="#39ff14">0</tspan><tspan x="449" dy="10" fill="#39ff14">5</tspan><tspan x="449" dy="10" fill="#39ff14">4</tspan><tspan x="449" dy="10" fill="#39ff14">[</tspan><tspan x="449" dy="10" fill="#39ff14">B</tspan><tspan x="449" dy="10" fill="#39ff14">8</tspan><tspan x="449" dy="10" fill="#39ff14">8</tspan><tspan x="449" dy="10" fill="#39ff14">=</tspan><tspan x="449" dy="10" fill="#39ff14">@</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-170;0,320" dur="3.435865110486315s" begin="2.6090774270678003s" repeatCount="indefinite"/>
+    <text x="433" y="0" font-family="monospace" font-size="10" opacity="0.21494618154226208" filter="url(#soft-glow)">
+      <tspan x="433" dy="10" fill="#d8ffd0">8</tspan><tspan x="433" dy="10" fill="#39ff14">.</tspan><tspan x="433" dy="10" fill="#39ff14">#</tspan><tspan x="433" dy="10" fill="#39ff14">+</tspan><tspan x="433" dy="10" fill="#39ff14">B</tspan><tspan x="433" dy="10" fill="#39ff14">3</tspan><tspan x="433" dy="10" fill="#39ff14">@</tspan><tspan x="433" dy="10" fill="#39ff14">.</tspan><tspan x="433" dy="10" fill="#39ff14">*</tspan><tspan x="433" dy="10" fill="#39ff14">:</tspan><tspan x="433" dy="10" fill="#39ff14">]</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-180;0,320" dur="2.2025962142165563s" begin="0.9742841104603703s" repeatCount="indefinite"/>
     </text>
-    <text x="481" y="0" font-family="monospace" font-size="10" opacity="0.2173435764181142" filter="url(#soft-glow)">
-      <tspan x="481" dy="10" fill="#d8ffd0">@</tspan><tspan x="481" dy="10" fill="#39ff14">0</tspan><tspan x="481" dy="10" fill="#39ff14">3</tspan><tspan x="481" dy="10" fill="#39ff14">#</tspan><tspan x="481" dy="10" fill="#39ff14">#</tspan><tspan x="481" dy="10" fill="#39ff14">.</tspan><tspan x="481" dy="10" fill="#39ff14">F</tspan><tspan x="481" dy="10" fill="#39ff14">E</tspan><tspan x="481" dy="10" fill="#39ff14">8</tspan><tspan x="481" dy="10" fill="#39ff14">=</tspan><tspan x="481" dy="10" fill="#39ff14">4</tspan><tspan x="481" dy="10" fill="#39ff14">4</tspan><tspan x="481" dy="10" fill="#39ff14">0</tspan><tspan x="481" dy="10" fill="#39ff14">?</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-210;0,320" dur="4.0847438455937315s" begin="3.8908684419104587s" repeatCount="indefinite"/>
+    <text x="454" y="0" font-family="monospace" font-size="10" opacity="0.2529559279753911" filter="url(#soft-glow)">
+      <tspan x="454" dy="10" fill="#d8ffd0">]</tspan><tspan x="454" dy="10" fill="#39ff14">3</tspan><tspan x="454" dy="10" fill="#39ff14">4</tspan><tspan x="454" dy="10" fill="#39ff14">]</tspan><tspan x="454" dy="10" fill="#39ff14">0</tspan><tspan x="454" dy="10" fill="#39ff14">+</tspan><tspan x="454" dy="10" fill="#39ff14">3</tspan><tspan x="454" dy="10" fill="#39ff14">F</tspan><tspan x="454" dy="10" fill="#39ff14">7</tspan><tspan x="454" dy="10" fill="#39ff14">E</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-170;0,320" dur="3.6594782960938455s" begin="1.0870081362912616s" repeatCount="indefinite"/>
     </text>
-    <text x="505" y="0" font-family="monospace" font-size="10" opacity="0.1469403718278278" filter="url(#soft-glow)">
-      <tspan x="505" dy="10" fill="#d8ffd0">?</tspan><tspan x="505" dy="10" fill="#39ff14">=</tspan><tspan x="505" dy="10" fill="#39ff14">C</tspan><tspan x="505" dy="10" fill="#39ff14">0</tspan><tspan x="505" dy="10" fill="#39ff14">1</tspan><tspan x="505" dy="10" fill="#39ff14">:</tspan><tspan x="505" dy="10" fill="#39ff14">9</tspan><tspan x="505" dy="10" fill="#39ff14">?</tspan><tspan x="505" dy="10" fill="#39ff14">E</tspan><tspan x="505" dy="10" fill="#39ff14">4</tspan><tspan x="505" dy="10" fill="#39ff14">[</tspan><tspan x="505" dy="10" fill="#39ff14">]</tspan><tspan x="505" dy="10" fill="#39ff14">1</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-200;0,320" dur="4.174452135024606s" begin="1.6815288322625797s" repeatCount="indefinite"/>
+    <text x="486" y="0" font-family="monospace" font-size="10" opacity="0.27788698267625295" filter="url(#soft-glow)">
+      <tspan x="486" dy="10" fill="#d8ffd0">C</tspan><tspan x="486" dy="10" fill="#39ff14">2</tspan><tspan x="486" dy="10" fill="#39ff14">[</tspan><tspan x="486" dy="10" fill="#39ff14">E</tspan><tspan x="486" dy="10" fill="#39ff14">@</tspan><tspan x="486" dy="10" fill="#39ff14">A</tspan><tspan x="486" dy="10" fill="#39ff14">C</tspan><tspan x="486" dy="10" fill="#39ff14">B</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-150;0,320" dur="2.649866850621811s" begin="3.9808397406594245s" repeatCount="indefinite"/>
     </text>
-    <text x="530" y="0" font-family="monospace" font-size="10" opacity="0.15585483798613659" filter="url(#soft-glow)">
-      <tspan x="530" dy="10" fill="#d8ffd0">#</tspan><tspan x="530" dy="10" fill="#39ff14">7</tspan><tspan x="530" dy="10" fill="#39ff14">1</tspan><tspan x="530" dy="10" fill="#39ff14">*</tspan><tspan x="530" dy="10" fill="#39ff14">:</tspan><tspan x="530" dy="10" fill="#39ff14">.</tspan><tspan x="530" dy="10" fill="#39ff14">9</tspan><tspan x="530" dy="10" fill="#39ff14">9</tspan><tspan x="530" dy="10" fill="#39ff14">3</tspan><tspan x="530" dy="10" fill="#39ff14">.</tspan><tspan x="530" dy="10" fill="#39ff14">1</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-180;0,320" dur="2.511896743036056s" begin="3.6762560988923014s" repeatCount="indefinite"/>
+    <text x="516" y="0" font-family="monospace" font-size="10" opacity="0.10838156763128817" filter="url(#soft-glow)">
+      <tspan x="516" dy="10" fill="#d8ffd0">4</tspan><tspan x="516" dy="10" fill="#39ff14">+</tspan><tspan x="516" dy="10" fill="#39ff14">*</tspan><tspan x="516" dy="10" fill="#39ff14">0</tspan><tspan x="516" dy="10" fill="#39ff14">#</tspan><tspan x="516" dy="10" fill="#39ff14">1</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-130;0,320" dur="2.871790864166378s" begin="1.119484774395801s" repeatCount="indefinite"/>
     </text>
-    <text x="555" y="0" font-family="monospace" font-size="10" opacity="0.16564065881195697" filter="url(#soft-glow)">
-      <tspan x="555" dy="10" fill="#d8ffd0">6</tspan><tspan x="555" dy="10" fill="#39ff14">E</tspan><tspan x="555" dy="10" fill="#39ff14">2</tspan><tspan x="555" dy="10" fill="#39ff14">@</tspan><tspan x="555" dy="10" fill="#39ff14">7</tspan><tspan x="555" dy="10" fill="#39ff14">4</tspan><tspan x="555" dy="10" fill="#39ff14">]</tspan><tspan x="555" dy="10" fill="#39ff14">]</tspan><tspan x="555" dy="10" fill="#39ff14">%</tspan><tspan x="555" dy="10" fill="#39ff14">;</tspan><tspan x="555" dy="10" fill="#39ff14">=</tspan><tspan x="555" dy="10" fill="#39ff14">*</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-190;0,320" dur="2.9449466474834223s" begin="1.978343077893305s" repeatCount="indefinite"/>
+    <text x="535" y="0" font-family="monospace" font-size="10" opacity="0.176117949035283" filter="url(#soft-glow)">
+      <tspan x="535" dy="10" fill="#d8ffd0">A</tspan><tspan x="535" dy="10" fill="#39ff14">7</tspan><tspan x="535" dy="10" fill="#39ff14">0</tspan><tspan x="535" dy="10" fill="#39ff14">$</tspan><tspan x="535" dy="10" fill="#39ff14">A</tspan><tspan x="535" dy="10" fill="#39ff14">*</tspan><tspan x="535" dy="10" fill="#39ff14">9</tspan><tspan x="535" dy="10" fill="#39ff14">E</tspan><tspan x="535" dy="10" fill="#39ff14">2</tspan><tspan x="535" dy="10" fill="#39ff14">;</tspan><tspan x="535" dy="10" fill="#39ff14">=</tspan><tspan x="535" dy="10" fill="#39ff14">B</tspan><tspan x="535" dy="10" fill="#39ff14">2</tspan><tspan x="535" dy="10" fill="#39ff14">D</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-210;0,320" dur="2.8971044190109696s" begin="3.4829032733034007s" repeatCount="indefinite"/>
     </text>
-    <text x="580" y="0" font-family="monospace" font-size="10" opacity="0.11007398432080241" filter="url(#soft-glow)">
-      <tspan x="580" dy="10" fill="#d8ffd0">8</tspan><tspan x="580" dy="10" fill="#39ff14">9</tspan><tspan x="580" dy="10" fill="#39ff14">#</tspan><tspan x="580" dy="10" fill="#39ff14">E</tspan><tspan x="580" dy="10" fill="#39ff14">9</tspan><tspan x="580" dy="10" fill="#39ff14">F</tspan><tspan x="580" dy="10" fill="#39ff14">#</tspan><tspan x="580" dy="10" fill="#39ff14">]</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-150;0,320" dur="2.2972905084650357s" begin="3.9291122675756194s" repeatCount="indefinite"/>
+    <text x="568" y="0" font-family="monospace" font-size="10" opacity="0.12188097328963261" filter="url(#soft-glow)">
+      <tspan x="568" dy="10" fill="#d8ffd0">3</tspan><tspan x="568" dy="10" fill="#39ff14">F</tspan><tspan x="568" dy="10" fill="#39ff14">8</tspan><tspan x="568" dy="10" fill="#39ff14">3</tspan><tspan x="568" dy="10" fill="#39ff14">*</tspan><tspan x="568" dy="10" fill="#39ff14">6</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-130;0,320" dur="3.7639926820855605s" begin="0.5090713643491633s" repeatCount="indefinite"/>
     </text>
-    <text x="614" y="0" font-family="monospace" font-size="10" opacity="0.2595644722806546" filter="url(#soft-glow)">
-      <tspan x="614" dy="10" fill="#d8ffd0">4</tspan><tspan x="614" dy="10" fill="#39ff14">F</tspan><tspan x="614" dy="10" fill="#39ff14">7</tspan><tspan x="614" dy="10" fill="#39ff14">]</tspan><tspan x="614" dy="10" fill="#39ff14">0</tspan><tspan x="614" dy="10" fill="#39ff14">9</tspan><tspan x="614" dy="10" fill="#39ff14">5</tspan><tspan x="614" dy="10" fill="#39ff14">8</tspan><tspan x="614" dy="10" fill="#39ff14">$</tspan><tspan x="614" dy="10" fill="#39ff14">F</tspan><tspan x="614" dy="10" fill="#39ff14">*</tspan><tspan x="614" dy="10" fill="#39ff14">1</tspan><tspan x="614" dy="10" fill="#39ff14">6</tspan><tspan x="614" dy="10" fill="#39ff14">7</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-210;0,320" dur="4.045307867362011s" begin="0.8265944756322073s" repeatCount="indefinite"/>
+    <text x="601" y="0" font-family="monospace" font-size="10" opacity="0.2465358375786135" filter="url(#soft-glow)">
+      <tspan x="601" dy="10" fill="#d8ffd0">7</tspan><tspan x="601" dy="10" fill="#39ff14">+</tspan><tspan x="601" dy="10" fill="#39ff14">[</tspan><tspan x="601" dy="10" fill="#39ff14">A</tspan><tspan x="601" dy="10" fill="#39ff14">4</tspan><tspan x="601" dy="10" fill="#39ff14">E</tspan><tspan x="601" dy="10" fill="#39ff14">=</tspan><tspan x="601" dy="10" fill="#39ff14">A</tspan><tspan x="601" dy="10" fill="#39ff14">;</tspan><tspan x="601" dy="10" fill="#39ff14">#</tspan><tspan x="601" dy="10" fill="#39ff14">4</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-180;0,320" dur="2.717349037480127s" begin="1.6685181625761336s" repeatCount="indefinite"/>
     </text>
-    <text x="642" y="0" font-family="monospace" font-size="10" opacity="0.24487431436873708" filter="url(#soft-glow)">
-      <tspan x="642" dy="10" fill="#d8ffd0">;</tspan><tspan x="642" dy="10" fill="#39ff14">7</tspan><tspan x="642" dy="10" fill="#39ff14">6</tspan><tspan x="642" dy="10" fill="#39ff14">[</tspan><tspan x="642" dy="10" fill="#39ff14">F</tspan><tspan x="642" dy="10" fill="#39ff14">C</tspan><tspan x="642" dy="10" fill="#39ff14">:</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-140;0,320" dur="2.8369812433594603s" begin="4.422268669278119s" repeatCount="indefinite"/>
+    <text x="629" y="0" font-family="monospace" font-size="10" opacity="0.19026336604471494" filter="url(#soft-glow)">
+      <tspan x="629" dy="10" fill="#d8ffd0">%</tspan><tspan x="629" dy="10" fill="#39ff14">*</tspan><tspan x="629" dy="10" fill="#39ff14">=</tspan><tspan x="629" dy="10" fill="#39ff14">:</tspan><tspan x="629" dy="10" fill="#39ff14">0</tspan><tspan x="629" dy="10" fill="#39ff14">[</tspan><tspan x="629" dy="10" fill="#39ff14">;</tspan><tspan x="629" dy="10" fill="#39ff14">?</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-150;0,320" dur="2.5093943600946194s" begin="2.931904392138295s" repeatCount="indefinite"/>
     </text>
-    <text x="673" y="0" font-family="monospace" font-size="10" opacity="0.23199973205113236" filter="url(#soft-glow)">
-      <tspan x="673" dy="10" fill="#d8ffd0">D</tspan><tspan x="673" dy="10" fill="#39ff14">E</tspan><tspan x="673" dy="10" fill="#39ff14">5</tspan><tspan x="673" dy="10" fill="#39ff14">;</tspan><tspan x="673" dy="10" fill="#39ff14">B</tspan><tspan x="673" dy="10" fill="#39ff14">3</tspan><tspan x="673" dy="10" fill="#39ff14">3</tspan><tspan x="673" dy="10" fill="#39ff14">]</tspan><tspan x="673" dy="10" fill="#39ff14">?</tspan><tspan x="673" dy="10" fill="#39ff14">.</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-170;0,320" dur="4.730963246055683s" begin="1.4380489767776785s" repeatCount="indefinite"/>
+    <text x="650" y="0" font-family="monospace" font-size="10" opacity="0.23140727408756498" filter="url(#soft-glow)">
+      <tspan x="650" dy="10" fill="#d8ffd0">.</tspan><tspan x="650" dy="10" fill="#39ff14">4</tspan><tspan x="650" dy="10" fill="#39ff14">.</tspan><tspan x="650" dy="10" fill="#39ff14">*</tspan><tspan x="650" dy="10" fill="#39ff14">6</tspan><tspan x="650" dy="10" fill="#39ff14">D</tspan><tspan x="650" dy="10" fill="#39ff14">.</tspan><tspan x="650" dy="10" fill="#39ff14">%</tspan><tspan x="650" dy="10" fill="#39ff14">F</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-160;0,320" dur="2.6793581768308035s" begin="1.2825073810915002s" repeatCount="indefinite"/>
     </text>
-    <text x="702" y="0" font-family="monospace" font-size="10" opacity="0.11678266777826395" filter="url(#soft-glow)">
-      <tspan x="702" dy="10" fill="#d8ffd0">$</tspan><tspan x="702" dy="10" fill="#39ff14">5</tspan><tspan x="702" dy="10" fill="#39ff14">9</tspan><tspan x="702" dy="10" fill="#39ff14">#</tspan><tspan x="702" dy="10" fill="#39ff14">.</tspan><tspan x="702" dy="10" fill="#39ff14">2</tspan><tspan x="702" dy="10" fill="#39ff14">.</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-140;0,320" dur="3.5347282454916593s" begin="1.6552368487347309s" repeatCount="indefinite"/>
+    <text x="675" y="0" font-family="monospace" font-size="10" opacity="0.17776261993461456" filter="url(#soft-glow)">
+      <tspan x="675" dy="10" fill="#d8ffd0">.</tspan><tspan x="675" dy="10" fill="#39ff14">#</tspan><tspan x="675" dy="10" fill="#39ff14">B</tspan><tspan x="675" dy="10" fill="#39ff14">8</tspan><tspan x="675" dy="10" fill="#39ff14">*</tspan><tspan x="675" dy="10" fill="#39ff14">?</tspan><tspan x="675" dy="10" fill="#39ff14">.</tspan><tspan x="675" dy="10" fill="#39ff14">D</tspan><tspan x="675" dy="10" fill="#39ff14">@</tspan><tspan x="675" dy="10" fill="#39ff14">A</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-170;0,320" dur="3.61863485238755s" begin="4.205340473610607s" repeatCount="indefinite"/>
     </text>
-    <text x="729" y="0" font-family="monospace" font-size="10" opacity="0.16430909263239568" filter="url(#soft-glow)">
-      <tspan x="729" dy="10" fill="#d8ffd0">]</tspan><tspan x="729" dy="10" fill="#39ff14">#</tspan><tspan x="729" dy="10" fill="#39ff14">2</tspan><tspan x="729" dy="10" fill="#39ff14">5</tspan><tspan x="729" dy="10" fill="#39ff14">.</tspan><tspan x="729" dy="10" fill="#39ff14">F</tspan><tspan x="729" dy="10" fill="#39ff14">?</tspan><tspan x="729" dy="10" fill="#39ff14">[</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-150;0,320" dur="2.597409324860898s" begin="1.1542008137013162s" repeatCount="indefinite"/>
+    <text x="705" y="0" font-family="monospace" font-size="10" opacity="0.1457094024992251" filter="url(#soft-glow)">
+      <tspan x="705" dy="10" fill="#d8ffd0">D</tspan><tspan x="705" dy="10" fill="#39ff14">C</tspan><tspan x="705" dy="10" fill="#39ff14">E</tspan><tspan x="705" dy="10" fill="#39ff14">5</tspan><tspan x="705" dy="10" fill="#39ff14">7</tspan><tspan x="705" dy="10" fill="#39ff14">0</tspan><tspan x="705" dy="10" fill="#39ff14">0</tspan><tspan x="705" dy="10" fill="#39ff14">+</tspan><tspan x="705" dy="10" fill="#39ff14">:</tspan><tspan x="705" dy="10" fill="#39ff14">5</tspan><tspan x="705" dy="10" fill="#39ff14">A</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-180;0,320" dur="2.3462451481329505s" begin="4.02964484307258s" repeatCount="indefinite"/>
     </text>
-    <text x="747" y="0" font-family="monospace" font-size="10" opacity="0.16524035328052322" filter="url(#soft-glow)">
-      <tspan x="747" dy="10" fill="#d8ffd0">+</tspan><tspan x="747" dy="10" fill="#39ff14">C</tspan><tspan x="747" dy="10" fill="#39ff14">A</tspan><tspan x="747" dy="10" fill="#39ff14">+</tspan><tspan x="747" dy="10" fill="#39ff14">=</tspan><tspan x="747" dy="10" fill="#39ff14">6</tspan><tspan x="747" dy="10" fill="#39ff14">]</tspan><tspan x="747" dy="10" fill="#39ff14">7</tspan><tspan x="747" dy="10" fill="#39ff14">;</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-160;0,320" dur="3.719953541474718s" begin="1.8890944231326694s" repeatCount="indefinite"/>
+    <text x="731" y="0" font-family="monospace" font-size="10" opacity="0.2723708359533321" filter="url(#soft-glow)">
+      <tspan x="731" dy="10" fill="#d8ffd0">D</tspan><tspan x="731" dy="10" fill="#39ff14">6</tspan><tspan x="731" dy="10" fill="#39ff14">2</tspan><tspan x="731" dy="10" fill="#39ff14">?</tspan><tspan x="731" dy="10" fill="#39ff14">$</tspan><tspan x="731" dy="10" fill="#39ff14">F</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-130;0,320" dur="2.813832020854076s" begin="3.485552529380936s" repeatCount="indefinite"/>
     </text>
-    <text x="765" y="0" font-family="monospace" font-size="10" opacity="0.10553849265862206" filter="url(#soft-glow)">
-      <tspan x="765" dy="10" fill="#d8ffd0">#</tspan><tspan x="765" dy="10" fill="#39ff14">+</tspan><tspan x="765" dy="10" fill="#39ff14">%</tspan><tspan x="765" dy="10" fill="#39ff14">0</tspan><tspan x="765" dy="10" fill="#39ff14">D</tspan><tspan x="765" dy="10" fill="#39ff14">#</tspan><tspan x="765" dy="10" fill="#39ff14">D</tspan><tspan x="765" dy="10" fill="#39ff14">7</tspan><tspan x="765" dy="10" fill="#39ff14">3</tspan><tspan x="765" dy="10" fill="#39ff14">D</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-170;0,320" dur="4.651356233341639s" begin="0.1726594947678604s" repeatCount="indefinite"/>
+    <text x="756" y="0" font-family="monospace" font-size="10" opacity="0.16474846852330302" filter="url(#soft-glow)">
+      <tspan x="756" dy="10" fill="#d8ffd0">#</tspan><tspan x="756" dy="10" fill="#39ff14">8</tspan><tspan x="756" dy="10" fill="#39ff14">[</tspan><tspan x="756" dy="10" fill="#39ff14">*</tspan><tspan x="756" dy="10" fill="#39ff14">#</tspan><tspan x="756" dy="10" fill="#39ff14">2</tspan><tspan x="756" dy="10" fill="#39ff14">5</tspan><tspan x="756" dy="10" fill="#39ff14">3</tspan><tspan x="756" dy="10" fill="#39ff14">3</tspan><tspan x="756" dy="10" fill="#39ff14">+</tspan><tspan x="756" dy="10" fill="#39ff14">$</tspan><tspan x="756" dy="10" fill="#39ff14">;</tspan><tspan x="756" dy="10" fill="#39ff14">.</tspan><tspan x="756" dy="10" fill="#39ff14">B</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-210;0,320" dur="4.264132584725322s" begin="3.2175099141552774s" repeatCount="indefinite"/>
     </text>
-    <text x="792" y="0" font-family="monospace" font-size="10" opacity="0.1577053708679806" filter="url(#soft-glow)">
-      <tspan x="792" dy="10" fill="#d8ffd0">7</tspan><tspan x="792" dy="10" fill="#39ff14">?</tspan><tspan x="792" dy="10" fill="#39ff14">F</tspan><tspan x="792" dy="10" fill="#39ff14">0</tspan><tspan x="792" dy="10" fill="#39ff14">:</tspan><tspan x="792" dy="10" fill="#39ff14">[</tspan><tspan x="792" dy="10" fill="#39ff14">.</tspan>
-      <animateTransform attributeName="transform" type="translate" values="0,-140;0,320" dur="4.150849826554715s" begin="3.6776734781332148s" repeatCount="indefinite"/>
+    <text x="785" y="0" font-family="monospace" font-size="10" opacity="0.12572790783854004" filter="url(#soft-glow)">
+      <tspan x="785" dy="10" fill="#d8ffd0">5</tspan><tspan x="785" dy="10" fill="#39ff14">F</tspan><tspan x="785" dy="10" fill="#39ff14">;</tspan><tspan x="785" dy="10" fill="#39ff14">0</tspan><tspan x="785" dy="10" fill="#39ff14">$</tspan><tspan x="785" dy="10" fill="#39ff14">?</tspan><tspan x="785" dy="10" fill="#39ff14">:</tspan><tspan x="785" dy="10" fill="#39ff14">0</tspan>
+      <animateTransform attributeName="transform" type="translate" values="0,-150;0,320" dur="3.736311208116334s" begin="4.101955719366438s" repeatCount="indefinite"/>
     </text>
 
   <rect x="2" width="796" height="42" fill="#39ff14" opacity="0.035">
@@ -250,22 +250,22 @@
 
   <rect x="550" y="164" width="64" height="24" rx="6" class="chip" stroke="#00b8a3" stroke-opacity="0.5" />
   <text x="571" y="176" font-family="'JetBrains Mono', monospace" font-size="10" fill="#00b8a3" text-anchor="middle" font-weight="bold">E</text>
-  <text x="603" y="180" font-family="'JetBrains Mono', monospace" font-size="11" fill="#c9d1d9">116</text>
+  <text x="603" y="180" font-family="'JetBrains Mono', monospace" font-size="11" fill="#c9d1d9">115</text>
 
   <rect x="622" y="164" width="64" height="24" rx="6" class="chip" stroke="#ffc01e" stroke-opacity="0.5" />
   <text x="643" y="176" font-family="'JetBrains Mono', monospace" font-size="10" fill="#ffc01e" text-anchor="middle" font-weight="bold">M</text>
-  <text x="675" y="180" font-family="'JetBrains Mono', monospace" font-size="11" fill="#c9d1d9">18</text>
+  <text x="675" y="180" font-family="'JetBrains Mono', monospace" font-size="11" fill="#c9d1d9">19</text>
 
   <rect x="694" y="164" width="64" height="24" rx="6" class="chip" stroke="#ff375f" stroke-opacity="0.5" />
   <text x="715" y="176" font-family="'JetBrains Mono', monospace" font-size="10" fill="#ff375f" text-anchor="middle" font-weight="bold">H</text>
   <text x="747" y="180" font-family="'JetBrains Mono', monospace" font-size="11" fill="#c9d1d9">3</text>
 
   <text x="550" y="212" class="label">GLOBAL RANKING</text>
-  <text x="550" y="236" class="value">#1,310,118</text>
+  <text x="550" y="236" class="value">#1,310,661</text>
 
   <rect x="550" y="248" width="198" height="8" class="bar-track" />
-  <rect x="550" y="248" width="167" height="8" fill="#00b8a3" opacity="0.85" />
-  <rect x="717" y="248" width="26" height="8" fill="#ffc01e" opacity="0.85" />
+  <rect x="550" y="248" width="166" height="8" fill="#00b8a3" opacity="0.85" />
+  <rect x="716" y="248" width="27" height="8" fill="#ffc01e" opacity="0.85" />
   <rect x="743" y="248" width="5" height="8" fill="#ff375f" opacity="0.85" />
 
   <text x="550" y="268" class="sub" font-size="9" fill="#58a6ff">difficulty split · LC API 6h</text>

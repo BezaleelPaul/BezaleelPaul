@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T08:09:39Z",
+  "generated_at": "2026-12-02T09:47:42Z",
   "profile": {
     "name": "Bezaleel Paul N",
     "alias": "BezForge",
     "location": "Bangalore, India",
     "role": "AI/ML · Full-Stack · Builder",
-    "status": "last pushed to voxera 20h ago",
+    "status": "last pushed to voxera 1d ago",
     "open_to_work": true,
     "focus": [
       "AI/ML",
@@ -48,16 +48,12 @@
   },
   "dashboard": {
     "total_30d": 30,
-    "streak": 1,
+    "streak": 0,
     "today": 0,
     "avg_per_day": 1.0,
-    "best_day": 20,
+    "best_day": 30,
     "best_day_date": "2026-11-30",
     "series": [
-      {
-        "date": "2026-11-02",
-        "count": 0
-      },
       {
         "date": "2026-11-03",
         "count": 0
@@ -152,11 +148,11 @@
       },
       {
         "date": "2026-11-26",
-        "count": 6
+        "count": 0
       },
       {
         "date": "2026-11-27",
-        "count": 4
+        "count": 0
       },
       {
         "date": "2026-11-28",
@@ -168,10 +164,14 @@
       },
       {
         "date": "2026-11-30",
-        "count": 20
+        "count": 30
       },
       {
         "date": "2026-12-01",
+        "count": 0
+      },
+      {
+        "date": "2026-12-02",
         "count": 0
       }
     ]
@@ -181,61 +181,61 @@
       "emoji": "📦",
       "action": "Pushed 0 commit to",
       "repo": "voxera",
-      "time": "20h ago"
+      "time": "1d ago"
     },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
       "repo": "voxera",
-      "time": "16h ago"
+      "time": "1d ago"
     },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
       "repo": "voxera",
-      "time": "16h ago"
+      "time": "1d ago"
     },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
       "repo": "voxera",
-      "time": "17h ago"
+      "time": "1d ago"
     },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
       "repo": "voxera",
-      "time": "17h ago"
+      "time": "1d ago"
+    },
+    {
+      "emoji": "🌿",
+      "action": "Created branch",
+      "repo": "voxera",
+      "time": "1d ago"
     },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
       "repo": "voxera",
-      "time": "17h ago"
+      "time": "1d ago"
     },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
       "repo": "voxera",
-      "time": "20h ago"
+      "time": "1d ago"
     },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
       "repo": "voxera",
-      "time": "20h ago"
-    },
-    {
-      "emoji": "🔀",
-      "action": "Merged PR in",
-      "repo": "voxera",
-      "time": "18h ago"
+      "time": "1d ago"
     },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
       "repo": "voxera",
-      "time": "20h ago"
+      "time": "1d ago"
     }
   ],
   "skills": [
@@ -371,10 +371,10 @@
     "leetcode": {
       "username": "BezaleelPaulN",
       "totalSolved": 274,
-      "easy": 116,
-      "medium": 18,
+      "easy": 115,
+      "medium": 19,
       "hard": 3,
-      "ranking": 1310118
+      "ranking": 1310661
     }
   },
   "projects": [
