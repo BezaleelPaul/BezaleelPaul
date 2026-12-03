@@ -200,7 +200,7 @@
   <text x="30" y="68" class="sec-title">// CODEFORCES</text>
   <line x1="30" y1="76" x2="250" y2="76" class="sec-line" />
 
-  <text x="30" y="94" class="handle">BezaleelPaulN2228</text>
+  <text x="30" y="94" class="handle">BezaleelPaulN</text>
 
   <rect x="30" y="104" width="93" height="20" rx="10" class="chip" stroke="#39ff14" stroke-opacity="0.6" />
   <text x="76" y="118" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="bold" fill="#39ff14" text-anchor="middle">UNAVAILABLE</text>
