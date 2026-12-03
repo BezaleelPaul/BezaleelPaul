@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:39:59Z",
+  "generated_at": "2026-12-03T12:43:03Z",
   "profile": {
     "name": "Bezaleel Paul N",
     "alias": "BezForge",
@@ -362,11 +362,11 @@
   "cp": {
     "codeforces": {
       "handle": "BezaleelPaulN",
-      "rating": 0,
-      "maxRating": 0,
-      "rank": "UNAVAILABLE",
-      "maxRank": "UNAVAILABLE",
-      "color": "#39ff14"
+      "rating": 959,
+      "maxRating": 959,
+      "rank": "NEWBIE",
+      "maxRank": "NEWBIE",
+      "color": "#8b949e"
     },
     "leetcode": {
       "username": "BezaleelPaulN",
