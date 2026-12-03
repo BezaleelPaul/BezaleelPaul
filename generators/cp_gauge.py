@@ -3,7 +3,7 @@ import json
 import random
 import urllib.request
 
-def fetch_codeforces_data(handle="BezaleelPaulN2228"):
+def fetch_codeforces_data(handle="BezaleelPaulN"):
     url = f"https://codeforces.com/api/user.info?handles={handle}"
     headers = {"User-Agent": "Mozilla/5.0"}
     req = urllib.request.Request(url, headers=headers)
@@ -135,7 +135,7 @@ def generate_matrix_columns(width, height):
     return cols
 
 def generate_cp_gauge():
-    cf_handle = "BezaleelPaulN2228"
+    cf_handle = "BezaleelPaulN"
     lc_username = "bezaleelpauln"
     cf_data = fetch_codeforces_data(cf_handle)
     lc_data = fetch_leetcode_data(lc_username)
