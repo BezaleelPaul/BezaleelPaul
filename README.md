@@ -55,7 +55,7 @@
 
 <div align="center">
 
-[![Codeforces](https://img.shields.io/badge/Codeforces-BezaleelPaulN-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=161b22)](https://codeforces.com/profile/BezaleelPaulN2228)
+[![Codeforces](https://img.shields.io/badge/Codeforces-BezaleelPaulN-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=161b22)](https://codeforces.com/profile/BezaleelPaulN)
 [![CodeChef](https://img.shields.io/badge/CodeChef-bezaleelpauln-5B4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=161b22)](https://www.codechef.com/users/bezaleelpauln)
 [![LeetCode](https://img.shields.io/badge/LeetCode-BezaleelPaulN-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=161b22)](https://leetcode.com/u/bezaleelpauln/)
 [![HackerRank](https://img.shields.io/badge/HackerRank-bezaleel321-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=161b22)](https://www.hackerrank.com/bezaleel321)
