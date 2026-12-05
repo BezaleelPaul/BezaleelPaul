@@ -88,7 +88,7 @@
   "education"   : "B.Tech CSE — CMR University | BS Data Science — IIT Madras",
   "alias"       : "BezForge",
   "location"    : "Bangalore, India",
-  "status"      : "🟢 Online — last pushed to BESCOM-Calculator 8h ago",
+  "status"      : "🟢 Online — last pushed to engineering-os 2d ago",
   "focus"       : ["AI/ML", "Software Engineering", "Competitive Programming"],
   "personality" : "Builder · Creator · Thinker",
   "mission"     : "I code what motivates me — on the spot. I enjoy the arts,\n                   contemplative thought, and multi-faceted, intellectually\n                   demanding, and imaginatively rigorous projects."
