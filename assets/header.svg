@@ -57,7 +57,7 @@
   <line x1="0" y1="190" x2="800" y2="190" class="divider" />
 
   <text x="30" y="20" class="greeting">
-    <tspan class="greeting-emoji">☀️</tspan> GOOD MORNING, I'M
+    <tspan class="greeting-emoji">🌤️</tspan> GOOD AFTERNOON, I'M
   </text>
 
   <text x="30" y="75" class="title-main">BEZALEEL PAUL N</text>
@@ -104,7 +104,7 @@
 
   <g transform="translate(30, 180)">
     <text class="boot-text" font-size="9">
-      2026-12-11 08:44 UTC UTC  ·  Profile auto-updates every 6h
+      2026-12-11 16:42 UTC UTC  ·  Profile auto-updates every 6h
     </text>
   </g>
 
@@ -115,24 +115,24 @@
   <text x="682" y="198" font-family="'JetBrains Mono', monospace" font-size="9" fill="#8b949e">ALL MODULES OK</text>
 
   
-    <text x="127" y="95" fill="#39ff14" opacity="0.3151495689455738" font-family="monospace" font-size="8">
-      F
-      <animate attributeName="y" values="75;227;75" dur="0.4970629420443576s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.3151495689455738;0" dur="0.4970629420443576s" repeatCount="indefinite"/>
+    <text x="104" y="68" fill="#39ff14" opacity="0.3127216134473655" font-family="monospace" font-size="8">
+      A
+      <animate attributeName="y" values="48;140;48" dur="0.4524552443875194s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.3127216134473655;0" dur="0.4524552443875194s" repeatCount="indefinite"/>
     </text>
-    <text x="34" y="65" fill="#39ff14" opacity="0.3094765920401182" font-family="monospace" font-size="8">
-      1
-      <animate attributeName="y" values="45;113;45" dur="0.5590914531504549s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.3094765920401182;0" dur="0.5590914531504549s" repeatCount="indefinite"/>
+    <text x="65" y="146" fill="#39ff14" opacity="0.1997556450782918" font-family="monospace" font-size="8">
+      D
+      <animate attributeName="y" values="126;194;126" dur="0.4585249657619184s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.1997556450782918;0" dur="0.4585249657619184s" repeatCount="indefinite"/>
     </text>
-    <text x="106" y="72" fill="#39ff14" opacity="0.3628527462577764" font-family="monospace" font-size="8">
-      7
-      <animate attributeName="y" values="52;216;52" dur="0.34787943761660817s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.3628527462577764;0" dur="0.34787943761660817s" repeatCount="indefinite"/>
+    <text x="105" y="178" fill="#39ff14" opacity="0.2871093013136945" font-family="monospace" font-size="8">
+      D
+      <animate attributeName="y" values="158;262;158" dur="0.3632254172056898s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.2871093013136945;0" dur="0.3632254172056898s" repeatCount="indefinite"/>
     </text>
-    <text x="95" y="42" fill="#39ff14" opacity="0.325192402952345" font-family="monospace" font-size="8">
-      0
-      <animate attributeName="y" values="22;90;22" dur="0.5254078066261045s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.325192402952345;0" dur="0.5254078066261045s" repeatCount="indefinite"/>
+    <text x="46" y="56" fill="#39ff14" opacity="0.30634136892480013" font-family="monospace" font-size="8">
+      5
+      <animate attributeName="y" values="36;164;36" dur="0.3789131440498885s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.30634136892480013;0" dur="0.3789131440498885s" repeatCount="indefinite"/>
     </text>
 </svg>
