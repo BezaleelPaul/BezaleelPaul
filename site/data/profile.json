@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T04:49:00Z",
+  "generated_at": "2026-12-12T21:17:42Z",
   "profile": {
     "name": "Bezaleel Paul N",
     "alias": "BezForge",
     "location": "Bangalore, India",
     "role": "AI/ML · Full-Stack · Builder",
-    "status": "last pushed to Urja-AI 11h ago",
+    "status": "last pushed to bezaleelpaul.github.io 13h ago",
     "open_to_work": true,
     "focus": [
       "AI/ML",
@@ -20,7 +20,7 @@
     "watchers": 5,
     "followers": 4,
     "following": 14,
-    "repos": 26,
+    "repos": 25,
     "gists": 0,
     "created": "2023-09-16T14:45:35Z",
     "top_repos": [
@@ -48,11 +48,11 @@
   },
   "dashboard": {
     "total_30d": 29,
-    "streak": 1,
-    "today": 0,
+    "streak": 2,
+    "today": 3,
     "avg_per_day": 1.0,
-    "best_day": 19,
-    "best_day_date": "2026-12-03",
+    "best_day": 14,
+    "best_day_date": "2026-12-11",
     "series": [
       {
         "date": "2026-11-13",
@@ -136,7 +136,7 @@
       },
       {
         "date": "2026-12-03",
-        "count": 19
+        "count": 5
       },
       {
         "date": "2026-12-04",
@@ -168,11 +168,11 @@
       },
       {
         "date": "2026-12-11",
-        "count": 3
+        "count": 14
       },
       {
         "date": "2026-12-12",
-        "count": 0
+        "count": 3
       }
     ]
   },
@@ -180,62 +180,62 @@
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
-      "repo": "Urja-AI",
-      "time": "11h ago"
+      "repo": "bezaleelpaul.github.io",
+      "time": "13h ago"
     },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
-      "repo": "bnmit-nadicare-health",
-      "time": "11h ago"
+      "repo": "bezaleelpaul.github.io",
+      "time": "15h ago"
+    },
+    {
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "evogrow-website",
+      "time": "14h ago"
+    },
+    {
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "GATE",
+      "time": "1d ago"
+    },
+    {
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "classroomcast",
+      "time": "1d ago"
+    },
+    {
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "Orbital-Observatory",
+      "time": "1d ago"
+    },
+    {
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "bezaleelpaul.github.io",
+      "time": "1d ago"
     },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
       "repo": "veltrix-sports-web",
-      "time": "12h ago"
-    },
-    {
-      "emoji": "💻",
-      "action": "Activity in",
-      "repo": "engineering-portfolio",
-      "time": "5d ago"
-    },
-    {
-      "emoji": "💻",
-      "action": "Activity in",
-      "repo": "robotics-lab",
-      "time": "5d ago"
-    },
-    {
-      "emoji": "💻",
-      "action": "Activity in",
-      "repo": "orbital-dark",
-      "time": "2d ago"
-    },
-    {
-      "emoji": "💻",
-      "action": "Activity in",
-      "repo": "godot-games-and-prototypes",
-      "time": "35d ago"
-    },
-    {
-      "emoji": "💻",
-      "action": "Activity in",
-      "repo": "GPUForge",
-      "time": "5d ago"
+      "time": "1d ago"
     },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
-      "repo": "ai-autonomous-exploration-rover",
-      "time": "5d ago"
+      "repo": "veltrix-sports",
+      "time": "1d ago"
     },
     {
-      "emoji": "💻",
-      "action": "Activity in",
-      "repo": "GATE",
-      "time": "5d ago"
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "engineering-skills",
+      "time": "1d ago"
     }
   ],
   "skills": [
@@ -374,7 +374,7 @@
       "easy": 115,
       "medium": 20,
       "hard": 3,
-      "ranking": 1307671
+      "ranking": 1308221
     }
   },
   "projects": [
