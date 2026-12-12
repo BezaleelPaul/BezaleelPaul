@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T16:43:04Z",
+  "generated_at": "2026-12-12T04:49:00Z",
   "profile": {
     "name": "Bezaleel Paul N",
     "alias": "BezForge",
     "location": "Bangalore, India",
     "role": "AI/ML · Full-Stack · Builder",
-    "status": "last pushed to ai-autonomous-exploration-rover 5d ago",
+    "status": "last pushed to Urja-AI 11h ago",
     "open_to_work": true,
     "focus": [
       "AI/ML",
@@ -15,17 +15,17 @@
     "mission": "I code what motivates me — on the spot. I enjoy the arts, contemplative thought, and multi-faceted, intellectually demanding, and imaginatively rigorous projects."
   },
   "stats": {
-    "stars": 6,
+    "stars": 5,
     "forks": 0,
-    "watchers": 6,
+    "watchers": 5,
     "followers": 4,
     "following": 14,
-    "repos": 43,
+    "repos": 26,
     "gists": 0,
     "created": "2023-09-16T14:45:35Z",
     "top_repos": [
       {
-        "name": "Drishti",
+        "name": "bezaleelpaul.github.io",
         "stars": 1
       },
       {
@@ -33,11 +33,11 @@
         "stars": 1
       },
       {
-        "name": "bezaleelpaul.github.io",
+        "name": "file_organizer_flutter",
         "stars": 1
       },
       {
-        "name": "file_organizer_flutter",
+        "name": "Drishti",
         "stars": 1
       },
       {
@@ -47,17 +47,13 @@
     ]
   },
   "dashboard": {
-    "total_30d": 30,
-    "streak": 0,
+    "total_30d": 29,
+    "streak": 1,
     "today": 0,
     "avg_per_day": 1.0,
-    "best_day": 27,
+    "best_day": 19,
     "best_day_date": "2026-12-03",
     "series": [
-      {
-        "date": "2026-11-12",
-        "count": 0
-      },
       {
         "date": "2026-11-13",
         "count": 0
@@ -140,7 +136,7 @@
       },
       {
         "date": "2026-12-03",
-        "count": 27
+        "count": 19
       },
       {
         "date": "2026-12-04",
@@ -152,7 +148,7 @@
       },
       {
         "date": "2026-12-06",
-        "count": 2
+        "count": 5
       },
       {
         "date": "2026-12-07",
@@ -164,7 +160,7 @@
       },
       {
         "date": "2026-12-09",
-        "count": 0
+        "count": 1
       },
       {
         "date": "2026-12-10",
@@ -172,11 +168,63 @@
       },
       {
         "date": "2026-12-11",
+        "count": 3
+      },
+      {
+        "date": "2026-12-12",
         "count": 0
       }
     ]
   },
   "activity": [
+    {
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "Urja-AI",
+      "time": "11h ago"
+    },
+    {
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "bnmit-nadicare-health",
+      "time": "11h ago"
+    },
+    {
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "veltrix-sports-web",
+      "time": "12h ago"
+    },
+    {
+      "emoji": "💻",
+      "action": "Activity in",
+      "repo": "engineering-portfolio",
+      "time": "5d ago"
+    },
+    {
+      "emoji": "💻",
+      "action": "Activity in",
+      "repo": "robotics-lab",
+      "time": "5d ago"
+    },
+    {
+      "emoji": "💻",
+      "action": "Activity in",
+      "repo": "orbital-dark",
+      "time": "2d ago"
+    },
+    {
+      "emoji": "💻",
+      "action": "Activity in",
+      "repo": "godot-games-and-prototypes",
+      "time": "35d ago"
+    },
+    {
+      "emoji": "💻",
+      "action": "Activity in",
+      "repo": "GPUForge",
+      "time": "5d ago"
+    },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
@@ -188,54 +236,6 @@
       "action": "Activity in",
       "repo": "GATE",
       "time": "5d ago"
-    },
-    {
-      "emoji": "📦",
-      "action": "Pushed 0 commit to",
-      "repo": "engineering-os",
-      "time": "7d ago"
-    },
-    {
-      "emoji": "📦",
-      "action": "Pushed 0 commit to",
-      "repo": "engineering-os",
-      "time": "7d ago"
-    },
-    {
-      "emoji": "📦",
-      "action": "Pushed 0 commit to",
-      "repo": "engineering-skills",
-      "time": "7d ago"
-    },
-    {
-      "emoji": "📦",
-      "action": "Pushed 0 commit to",
-      "repo": "BESCOM-Calculator",
-      "time": "6d ago"
-    },
-    {
-      "emoji": "📦",
-      "action": "Pushed 0 commit to",
-      "repo": "engineering-skills",
-      "time": "7d ago"
-    },
-    {
-      "emoji": "📦",
-      "action": "Pushed 0 commit to",
-      "repo": "engineering-os",
-      "time": "8d ago"
-    },
-    {
-      "emoji": "📦",
-      "action": "Pushed 0 commit to",
-      "repo": "engineering-skills",
-      "time": "8d ago"
-    },
-    {
-      "emoji": "📦",
-      "action": "Pushed 0 commit to",
-      "repo": "engineering-skills",
-      "time": "8d ago"
     }
   ],
   "skills": [
