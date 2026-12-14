@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T10:52:55Z",
+  "generated_at": "2026-12-14T02:57:09Z",
   "profile": {
     "name": "Bezaleel Paul N",
     "alias": "BezForge",
     "location": "Bangalore, India",
     "role": "AI/ML · Full-Stack · Builder",
-    "status": "last pushed to bezaleelpaul.github.io 1d ago",
+    "status": "last pushed to robotics-lab 2d ago",
     "open_to_work": true,
     "focus": [
       "AI/ML",
@@ -15,12 +15,12 @@
     "mission": "I code what motivates me — on the spot. I enjoy the arts, contemplative thought, and multi-faceted, intellectually demanding, and imaginatively rigorous projects."
   },
   "stats": {
-    "stars": 5,
+    "stars": 4,
     "forks": 0,
-    "watchers": 5,
+    "watchers": 4,
     "followers": 4,
     "following": 14,
-    "repos": 25,
+    "repos": 24,
     "gists": 0,
     "created": "2023-09-16T14:45:35Z",
     "top_repos": [
@@ -37,10 +37,6 @@
         "stars": 1
       },
       {
-        "name": "Drishti",
-        "stars": 1
-      },
-      {
         "name": "kana-dojo",
         "stars": 1
       }
@@ -48,16 +44,12 @@
   },
   "dashboard": {
     "total_30d": 29,
-    "streak": 2,
+    "streak": 0,
     "today": 0,
     "avg_per_day": 1.0,
-    "best_day": 14,
+    "best_day": 17,
     "best_day_date": "2026-12-11",
     "series": [
-      {
-        "date": "2026-11-14",
-        "count": 0
-      },
       {
         "date": "2026-11-15",
         "count": 0
@@ -132,7 +124,7 @@
       },
       {
         "date": "2026-12-03",
-        "count": 4
+        "count": 2
       },
       {
         "date": "2026-12-04",
@@ -140,7 +132,7 @@
       },
       {
         "date": "2026-12-05",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-12-06",
@@ -164,7 +156,7 @@
       },
       {
         "date": "2026-12-11",
-        "count": 14
+        "count": 17
       },
       {
         "date": "2026-12-12",
@@ -173,10 +165,38 @@
       {
         "date": "2026-12-13",
         "count": 0
+      },
+      {
+        "date": "2026-12-14",
+        "count": 0
       }
     ]
   },
   "activity": [
+    {
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "robotics-lab",
+      "time": "2d ago"
+    },
+    {
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "engineering-portfolio",
+      "time": "2d ago"
+    },
+    {
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "Urja-AI",
+      "time": "2d ago"
+    },
+    {
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "ai-autonomous-exploration-rover",
+      "time": "2d ago"
+    },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
@@ -205,37 +225,13 @@
       "emoji": "📦",
       "action": "Pushed 0 commit to",
       "repo": "GATE",
-      "time": "1d ago"
+      "time": "2d ago"
     },
     {
       "emoji": "📦",
       "action": "Pushed 0 commit to",
       "repo": "classroomcast",
-      "time": "1d ago"
-    },
-    {
-      "emoji": "📦",
-      "action": "Pushed 0 commit to",
-      "repo": "Orbital-Observatory",
-      "time": "1d ago"
-    },
-    {
-      "emoji": "📦",
-      "action": "Pushed 0 commit to",
-      "repo": "bezaleelpaul.github.io",
-      "time": "1d ago"
-    },
-    {
-      "emoji": "📦",
-      "action": "Pushed 0 commit to",
-      "repo": "veltrix-sports-web",
-      "time": "1d ago"
-    },
-    {
-      "emoji": "📦",
-      "action": "Pushed 0 commit to",
-      "repo": "veltrix-sports",
-      "time": "1d ago"
+      "time": "2d ago"
     }
   ],
   "skills": [

@@ -57,7 +57,7 @@
   <line x1="0" y1="190" x2="800" y2="190" class="divider" />
 
   <text x="30" y="20" class="greeting">
-    <tspan class="greeting-emoji">☀️</tspan> GOOD MORNING, I'M
+    <tspan class="greeting-emoji">🌙</tspan> NIGHT OWL, I'M
   </text>
 
   <text x="30" y="75" class="title-main">BEZALEEL PAUL N</text>
@@ -74,7 +74,7 @@
     <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
   </circle>
   <text x="45" y="126" class="boot-text">
-    <tspan class="boot-highlight">ACTIVE</tspan> · Building <tspan class="boot-highlight">bezaleelpaul.github.io</tspan>
+    <tspan class="boot-highlight">ACTIVE</tspan> · Building <tspan class="boot-highlight">robotics-lab</tspan>
   </text>
 
   <text x="30" y="148" class="boot-text" font-size="10">
@@ -93,7 +93,7 @@
     <line x1="15" y1="28" x2="175" y2="28" stroke="#30363d" stroke-width="0.5" />
 
     <text x="95" y="50" class="stat-label">PUBLIC REPOS</text>
-    <text x="95" y="70" class="stat-value">25</text>
+    <text x="95" y="70" class="stat-value">24</text>
 
     <text x="50" y="100" class="stat-label" text-anchor="middle">FOLLOWERS</text>
     <text x="50" y="120" class="stat-value">4</text>
@@ -104,7 +104,7 @@
 
   <g transform="translate(30, 180)">
     <text class="boot-text" font-size="9">
-      2026-12-13 10:52 UTC UTC  ·  Profile auto-updates every 6h
+      2026-12-14 02:57 UTC UTC  ·  Profile auto-updates every 6h
     </text>
   </g>
 
@@ -115,24 +115,19 @@
   <text x="682" y="198" font-family="'JetBrains Mono', monospace" font-size="9" fill="#8b949e">ALL MODULES OK</text>
 
   
-    <text x="43" y="101" fill="#39ff14" opacity="0.3796557826471576" font-family="monospace" font-size="8">
-      A
-      <animate attributeName="y" values="81;197;81" dur="0.5236716046377696s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.3796557826471576;0" dur="0.5236716046377696s" repeatCount="indefinite"/>
+    <text x="142" y="111" fill="#39ff14" opacity="0.1783030429393514" font-family="monospace" font-size="8">
+      2
+      <animate attributeName="y" values="91;183;91" dur="0.5684674105831315s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.1783030429393514;0" dur="0.5684674105831315s" repeatCount="indefinite"/>
     </text>
-    <text x="46" y="146" fill="#39ff14" opacity="0.3725903306326668" font-family="monospace" font-size="8">
-      7
-      <animate attributeName="y" values="126;254;126" dur="0.3690173492259958s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.3725903306326668;0" dur="0.3690173492259958s" repeatCount="indefinite"/>
+    <text x="101" y="111" fill="#39ff14" opacity="0.19344770150946544" font-family="monospace" font-size="8">
+      5
+      <animate attributeName="y" values="91;207;91" dur="0.43589538568977726s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.19344770150946544;0" dur="0.43589538568977726s" repeatCount="indefinite"/>
     </text>
-    <text x="121" y="111" fill="#39ff14" opacity="0.30983079572198224" font-family="monospace" font-size="8">
-      1
-      <animate attributeName="y" values="91;219;91" dur="0.4839562303428062s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.30983079572198224;0" dur="0.4839562303428062s" repeatCount="indefinite"/>
-    </text>
-    <text x="91" y="71" fill="#39ff14" opacity="0.37389298309187546" font-family="monospace" font-size="8">
-      9
-      <animate attributeName="y" values="51;191;51" dur="0.543283520999397s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.37389298309187546;0" dur="0.543283520999397s" repeatCount="indefinite"/>
+    <text x="59" y="44" fill="#39ff14" opacity="0.20068146806195572" font-family="monospace" font-size="8">
+      F
+      <animate attributeName="y" values="24;104;24" dur="0.6109027066695174s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.20068146806195572;0" dur="0.6109027066695174s" repeatCount="indefinite"/>
     </text>
 </svg>
