@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T23:55:10Z",
+  "generated_at": "2026-12-22T04:54:21Z",
   "profile": {
     "name": "Bezaleel Paul N",
     "alias": "BezForge",
     "location": "Bangalore, India",
     "role": "AI/ML · Full-Stack · Builder",
-    "status": "last pushed to antigravity-skill-orchestrator 2d ago",
+    "status": "last pushed to evogrow-website 1d ago",
     "open_to_work": true,
     "focus": [
       "AI/ML",
@@ -50,10 +50,6 @@
     "best_day": 17,
     "best_day_date": "2026-12-11",
     "series": [
-      {
-        "date": "2026-11-22",
-        "count": 0
-      },
       {
         "date": "2026-11-23",
         "count": 0
@@ -108,7 +104,7 @@
       },
       {
         "date": "2026-12-06",
-        "count": 2
+        "count": 1
       },
       {
         "date": "2026-12-07",
@@ -164,15 +160,25 @@
       },
       {
         "date": "2026-12-20",
-        "count": 0
+        "count": 1
       },
       {
         "date": "2026-12-21",
+        "count": 0
+      },
+      {
+        "date": "2026-12-22",
         "count": 0
       }
     ]
   },
   "activity": [
+    {
+      "emoji": "📦",
+      "action": "Pushed 0 commit to",
+      "repo": "evogrow-website",
+      "time": "1d ago"
+    },
     {
       "emoji": "⭐",
       "action": "Starred",
@@ -225,12 +231,6 @@
       "emoji": "📦",
       "action": "Pushed 0 commit to",
       "repo": "engineering-portfolio",
-      "time": "10d ago"
-    },
-    {
-      "emoji": "📦",
-      "action": "Pushed 0 commit to",
-      "repo": "Urja-AI",
       "time": "10d ago"
     }
   ],
