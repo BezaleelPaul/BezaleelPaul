@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:06:21Z",
+  "generated_at": "2026-12-31T04:24:14Z",
   "profile": {
     "name": "Bezaleel Paul N",
     "alias": "BezForge",
@@ -50,10 +50,6 @@
     "best_day": 15,
     "best_day_date": "2026-12-11",
     "series": [
-      {
-        "date": "2026-12-01",
-        "count": 0
-      },
       {
         "date": "2026-12-02",
         "count": 0
@@ -168,6 +164,10 @@
       },
       {
         "date": "2026-12-30",
+        "count": 0
+      },
+      {
+        "date": "2026-12-31",
         "count": 0
       }
     ]
@@ -358,11 +358,11 @@
   "cp": {
     "codeforces": {
       "handle": "BezaleelPaulN",
-      "rating": 0,
-      "maxRating": 0,
-      "rank": "UNAVAILABLE",
-      "maxRank": "UNAVAILABLE",
-      "color": "#39ff14"
+      "rating": 959,
+      "maxRating": 959,
+      "rank": "NEWBIE",
+      "maxRank": "NEWBIE",
+      "color": "#8b949e"
     },
     "leetcode": {
       "username": "BezaleelPaulN",
